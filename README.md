@@ -82,7 +82,7 @@ java Main
 ```
 
 ## D. Screenshots
-![Program output](docs/screenshots/output.png)
+![Program output](docs/screenshots/screen1.jpg)
 
 ## E. Reflection
 This assignment helped me to strengthen my understanding of classes, objects, constructors and arrays of objects. I gained practical experience in setting up a Java project in IntelliJ IDEA and organising the source files correctly. One of the difficulties I encountered was placing the classes in the `src` folder, as the program could not be run until the project structure was correct.
